@@ -19,7 +19,7 @@ export default function CurrentProjectCards({ projects }: { projects: CurrentPro
 
   return (
     <>
-      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {projects.map((p) => {
           const photos = p.photos ?? [];
           const cover = photos.length - 1;

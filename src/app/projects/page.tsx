@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Projects | BirchBuild",
     description:
-      "38 completed projects across Chicago's West Town, Ukrainian Village, Wicker Park, and Bucktown. Four more under construction.",
+      "38 completed projects across Chicago's West Town, Ukrainian Village, Wicker Park, and Bucktown. Five more under construction.",
     url: "/projects",
     images: [OG_IMAGE],
   },
@@ -824,6 +824,14 @@ export const currentProjects: CurrentProject[] = [
     units: "6 units",
     photos: [1, 2, 3, 4].map((n) => `/projects/1314-w-18th-pl/${n}.jpg`),
   },
+  {
+    address: "612 N. Ogden",
+    neighborhood: "West Town",
+    type: "Gut Rehab · Residential",
+    units: "3 units",
+    // 1–3 owner progress photos; 4 is the pre-construction facade from the 2026 sale listing (MLS 12570951).
+    photos: [1, 2, 3, 4].map((n) => `/projects/612-n-ogden/${n}.jpg`),
+  },
 ];
 
 export default function ProjectsPage() {
@@ -839,7 +847,7 @@ export default function ProjectsPage() {
           </h1>
           <p className="text-lg text-[#1C3050] max-w-2xl leading-relaxed">
             38 completed projects across Chicago&apos;s West Town, Ukrainian Village,
-            Wicker Park, Bucktown, and surrounding neighborhoods. Four more under
+            Wicker Park, Bucktown, and surrounding neighborhoods. Five more under
             construction.
           </p>
         </div>
