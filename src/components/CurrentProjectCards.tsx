@@ -19,7 +19,7 @@ export default function CurrentProjectCards({ projects }: { projects: CurrentPro
 
   return (
     <>
-      <div className="grid md:grid-cols-3 gap-6 items-start">
+      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
         {projects.map((p) => {
           const photos = p.photos ?? [];
           const cover = photos.length - 1;
@@ -46,10 +46,10 @@ export default function CurrentProjectCards({ projects }: { projects: CurrentPro
                   </span>
                 </button>
               )}
-              <div className="p-7">
+              <div className="p-6">
                 <div className="flex items-center gap-2 mb-4">
                   <span className="inline-block w-2 h-2 rounded-full bg-[#2980B9] animate-pulse" />
-                  <span className="text-xs font-semibold uppercase tracking-widest text-[#2980B9]">
+                  <span className="text-xs font-semibold uppercase tracking-wider whitespace-nowrap text-[#2980B9]">
                     Under Construction
                   </span>
                 </div>

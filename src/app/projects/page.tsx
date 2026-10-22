@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Projects | BirchBuild",
     description:
-      "38 completed projects across Chicago's West Town, Ukrainian Village, Wicker Park, and Bucktown. Three more under construction.",
+      "38 completed projects across Chicago's West Town, Ukrainian Village, Wicker Park, and Bucktown. Four more under construction.",
     url: "/projects",
     images: [OG_IMAGE],
   },
@@ -817,6 +817,13 @@ export const currentProjects: CurrentProject[] = [
     units: "8 units",
     photos: [1, 2].map((n) => `/projects/2556-w-madison/${n}.jpg`),
   },
+  {
+    address: "1314 W. 18th Pl",
+    neighborhood: "Pilsen",
+    type: "Gut Rehab · Residential",
+    units: "6 units",
+    photos: [1, 2, 3, 4].map((n) => `/projects/1314-w-18th-pl/${n}.jpg`),
+  },
 ];
 
 export default function ProjectsPage() {
@@ -832,7 +839,7 @@ export default function ProjectsPage() {
           </h1>
           <p className="text-lg text-[#1C3050] max-w-2xl leading-relaxed">
             38 completed projects across Chicago&apos;s West Town, Ukrainian Village,
-            Wicker Park, Bucktown, and surrounding neighborhoods. Three more under
+            Wicker Park, Bucktown, and surrounding neighborhoods. Four more under
             construction.
           </p>
         </div>
