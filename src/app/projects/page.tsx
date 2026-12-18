@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Projects | BirchBuild",
     description:
-      "38 completed projects across Chicago's West Town, Ukrainian Village, Wicker Park, and Bucktown. Five more under construction.",
+      "38 completed projects across Chicago's West Town, Ukrainian Village, Wicker Park, and Bucktown. Six more under construction.",
     url: "/projects",
     images: [OG_IMAGE],
   },
@@ -801,7 +801,7 @@ export const currentProjects: CurrentProject[] = [
     neighborhood: "Pilsen",
     type: "New Construction · Residential",
     units: "3 units",
-    photos: [1, 2, 3].map((n) => `/projects/1750-w-19th/${n}.jpg`),
+    photos: [1, 2, 3, 4, 5].map((n) => `/projects/1750-w-19th/${n}.jpg`),
   },
   {
     address: "2552 W. Madison",
@@ -832,6 +832,13 @@ export const currentProjects: CurrentProject[] = [
     // 1–3 owner progress photos; 4 is the pre-construction facade from the 2026 sale listing (MLS 12570951).
     photos: [1, 2, 3, 4].map((n) => `/projects/612-n-ogden/${n}.jpg`),
   },
+  {
+    address: "852 N. Hermitage",
+    neighborhood: "East Village",
+    type: "Gut Rehab · Residential",
+    units: "Single-family · 2,400 sq ft",
+    photos: [`/projects/852-n-hermitage/1.jpg`],
+  },
 ];
 
 export default function ProjectsPage() {
@@ -847,7 +854,7 @@ export default function ProjectsPage() {
           </h1>
           <p className="text-lg text-[#1C3050] max-w-2xl leading-relaxed">
             38 completed projects across Chicago&apos;s West Town, Ukrainian Village,
-            Wicker Park, Bucktown, and surrounding neighborhoods. Five more under
+            Wicker Park, Bucktown, and surrounding neighborhoods. Six more under
             construction.
           </p>
         </div>
