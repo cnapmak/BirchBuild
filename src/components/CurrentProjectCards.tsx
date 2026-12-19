@@ -32,7 +32,7 @@ export default function CurrentProjectCards({ projects }: { projects: CurrentPro
                 <button
                   onClick={() => setOpen({ project: p, index: cover })}
                   className="relative block w-full aspect-[4/3] overflow-hidden group"
-                  aria-label={`View ${photos.length} progress photos of ${p.address}`}
+                  aria-label={`View ${photos.length} progress ${photos.length === 1 ? "photo" : "photos"} of ${p.address}`}
                 >
                   <Image
                     src={photos[cover]}
@@ -42,7 +42,7 @@ export default function CurrentProjectCards({ projects }: { projects: CurrentPro
                     sizes="(max-width: 768px) 100vw, 33vw"
                   />
                   <span className="absolute bottom-3 right-3 text-xs font-medium text-white bg-black/50 px-2.5 py-1 rounded-full">
-                    {photos.length} progress photos
+                    {photos.length} progress {photos.length === 1 ? "photo" : "photos"}
                   </span>
                 </button>
               )}

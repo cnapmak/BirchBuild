@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -83,22 +84,15 @@ export default function Nav() {
 }
 
 function BirchLogo() {
+  // Birch Build's dog mascot holding rolled plans, from the 2026 business card design.
   return (
-    <svg
-      width="28"
-      height="28"
-      viewBox="0 0 28 28"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      {/* Birch tree silhouette */}
-      <rect x="12.5" y="14" width="3" height="12" fill="#1C3050" rx="1" />
-      <ellipse cx="14" cy="9" rx="7" ry="9" fill="#1A4F8A" />
-      <ellipse cx="9" cy="13" rx="4" ry="5" fill="#4A82B5" />
-      <ellipse cx="19" cy="13" rx="4" ry="5" fill="#4A82B5" />
-      {/* Bark marks */}
-      <rect x="13" y="16" width="2" height="1" fill="#DDE9F7" rx="0.5" opacity="0.6" />
-      <rect x="13" y="19" width="2" height="1" fill="#DDE9F7" rx="0.5" opacity="0.6" />
-    </svg>
+    <Image
+      src="/logo-dog.png"
+      alt=""
+      width={43}
+      height={44}
+      priority
+      className="h-11 w-auto"
+    />
   );
 }
